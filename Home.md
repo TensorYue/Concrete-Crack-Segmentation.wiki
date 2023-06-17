@@ -1,0 +1,2 @@
+Welcome to the Concrete-Crack-Segmentation wiki!
+This project provides an algorithm (and code) dubbed "Inception U-net" which has a superior performance to the traditional U-net architecture for concrete crack segmentation when trained on a dataset having different characteristics then the test dataset, and thus removing one hurdle preventing implementation in real-life projects
